@@ -1,0 +1,6 @@
+{
+  "name": "Overlay Menu",
+  "description": "Display over other apps permission manager and modular floating overlay menu ready for custom features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

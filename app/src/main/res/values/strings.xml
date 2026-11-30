@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">Overlay Menu</string>
+
+    <!-- Status & Permissions -->
+    <string name="hero_subtitle">Floating Layer &amp; Permission Hub</string>
+    <string name="permission_status_granted">Display Permission Active</string>
+    <string name="permission_status_missing">Display Permission Needed</string>
+    <string name="permission_status_granted_desc">System overlay layer is authorized. You can launch and drag the floating menu over any app.</string>
+    <string name="permission_status_missing_desc">Allow \"Display over other apps\" in Android Settings so the floating menu can stay above other apps.</string>
+    <string name="overlay_running_badge">Overlay Active</string>
+    <string name="overlay_idle_badge">Overlay Idle</string>
+
+    <!-- Permission Steps -->
+    <string name="section_permissions">Permissions</string>
+    <string name="step_overlay_title">Display Over Other Apps</string>
+    <string name="step_overlay_desc">Required to render the floating bubble and expandable menu above other apps.</string>
+    <string name="action_grant_overlay">Grant Permission</string>
+    <string name="action_manage_overlay">Open Settings</string>
+    <string name="step_notifications_title">Service Notification</string>
+    <string name="step_notifications_desc">Keeps the floating overlay stable in the background on Android 13+.</string>
+    <string name="action_allow_notifications">Allow</string>
+    <string name="status_granted">Granted</string>
+    <string name="status_required">Required</string>
+    <string name="status_optional">Optional</string>
+
+    <!-- Overlay Controls -->
+    <string name="section_controls">Overlay Controls</string>
+    <string name="action_launch_overlay">Launch Floating Menu</string>
+    <string name="action_stop_overlay">Stop Floating Menu</string>
+    <string name="label_start_expanded">Open Menu on Launch</string>
+    <string name="desc_start_expanded">Show the full floating menu immediately instead of starting as a minimized pill.</string>
+    <string name="label_snap_to_edge">Snap Handle to Edge</string>
+    <string name="desc_snap_to_edge">Anchor the minimized floating button to the nearest screen edge after dragging.</string>
+    <string name="label_overlay_opacity">Menu Surface Opacity</string>
+
+    <!-- Modular Slots -->
+    <string name="section_menu_slots">Menu Slots</string>
+    <string name="section_menu_slots_hint">Active items displayed inside the floating overlay menu. Add custom features to OverlayMenuRegistry.</string>
+    <string name="action_add_slot">Add Custom Slot</string>
+    <string name="dialog_add_slot_title">Add Menu Slot</string>
+    <string name="dialog_slot_label_hint">Slot Label (e.g. Quick Note)</string>
+    <string name="dialog_slot_subtitle_hint">Action Hint (e.g. Ready for feature)</string>
+    <string name="action_add">Add</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_reset_slots">Reset Defaults</string>
+
+    <!-- Floating Overlay UI -->
+    <string name="overlay_bubble_cd">Open floating overlay menu</string>
+    <string name="overlay_menu_title">Overlay Menu</string>
+    <string name="overlay_collapse_cd">Minimize overlay menu</string>
+    <string name="overlay_close_cd">Stop and close overlay</string>
+    <string name="overlay_open_app">Open Host App</string>
+    <string name="overlay_minimize">Minimize</string>
+    <string name="overlay_stop">Stop Service</string>
+    <string name="overlay_notification_channel_name">Floating Overlay Service</string>
+    <string name="overlay_notification_channel_desc">Keeps the floating overlay menu active over other apps.</string>
+    <string name="overlay_notification_title">Overlay Menu Active</string>
+    <string name="overlay_notification_text">Tap to open Overlay Menu controls.</string>
+    <string name="overlay_notification_stop">Stop</string>
+</resources>

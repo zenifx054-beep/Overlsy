@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Back shadow/secondary layer card -->
+    <path
+        android:fillColor="#0D9488"
+        android:fillAlpha="0.55"
+        android:pathData="M48,38 L72,38 A8,8 0 0,1 80,46 L80,72 A8,8 0 0,1 72,80 L46,80 A8,8 0 0,1 38,72 L38,48 A10,10 0 0,1 48,38 Z" />
+    <!-- Primary floating overlay card -->
+    <path
+        android:fillColor="#2DD4BF"
+        android:pathData="M36,28 L64,28 A8,8 0 0,1 72,36 L72,64 A8,8 0 0,1 64,72 L36,72 A8,8 0 0,1 28,64 L28,36 A8,8 0 0,1 36,28 Z" />
+    <!-- Menu lines -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M38,40 L62,40 A2,2 0 0,1 64,42 L64,43 A2,2 0 0,1 62,45 L38,45 A2,2 0 0,1 36,43 L36,42 A2,2 0 0,1 38,40 Z" />
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M38,48.5 L57,48.5 A2,2 0 0,1 59,50.5 L59,51.5 A2,2 0 0,1 57,53.5 L38,53.5 A2,2 0 0,1 36,51.5 L36,50.5 A2,2 0 0,1 38,48.5 Z" />
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M38,57 L51,57 A2,2 0 0,1 53,59 L53,60 A2,2 0 0,1 51,62 L38,62 A2,2 0 0,1 36,60 L36,59 A2,2 0 0,1 38,57 Z" />
+</vector>
